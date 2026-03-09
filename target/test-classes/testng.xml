@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="GraphQL API Test Suite" parallel="methods" thread-count="5" verbose="2">
+
+    <!--
+        Global listener registration ensures Allure Reports wiring is active
+        even for test classes that do not extend BaseApiTest.
+    -->
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+
+    <!--
+        Countries API Tests — run against the public https://countries.trevorblades.com API.
+        These tests are self-contained and do not require a custom server.
+    -->
+    <test name="Countries API Tests">
+    <groups>
+            <run>
+                <include name="smoke1"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="com.graphql.framework.tests.*"/>
+        </packages>
+    </test>
+
+</suite>

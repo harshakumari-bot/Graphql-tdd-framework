@@ -1,0 +1,30 @@
+<div>POST to https://countries.trevorblades.com/graphql</div>
+
+<h4>Body</h4>
+<div>
+    <pre class="preformated-text">
+{
+    &quot;variables&quot;: {
+        &quot;code&quot;: &quot;US&quot;
+    },
+    &quot;query&quot;: &quot;query GetCountry($code: ID!) {\n  country(code: $code) {\n    code\n    name\n    native\n    capital\n    currency\n    emoji\n    phone\n    continent {\n      code\n      name\n    }\n    languages {\n      code\n      name\n    }\n  }\n}\n&quot;
+}    </pre>
+</div>
+
+<h4>Headers</h4>
+<div>
+        <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+        <div>Content-Type: application/json</div>
+</div>
+
+
+
+<h4>Curl</h4>
+<div>
+curl -v -X POST &#39;https://countries.trevorblades.com/graphql&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;variables&quot;: {
+        &quot;code&quot;: &quot;US&quot;
+    },
+    &quot;query&quot;: &quot;query GetCountry($code: ID!) {\n  country(code: $code) {\n    code\n    name\n    native\n    capital\n    currency\n    emoji\n    phone\n    continent {\n      code\n      name\n    }\n    languages {\n      code\n      name\n    }\n  }\n}\n&quot;
+}&#39;
+</div>

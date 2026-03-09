@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+    Regression suite — runs all tests tagged with groups="regression".
+    Full 22-test suite; intended for CI pipeline runs on every PR/merge.
+
+    Run with: mvn test -Dsurefire.suiteXmlFiles=src/test/resources/testng-regression.xml
+    Or simply: mvn test   (testng.xml points to this same set of classes)
+-->
+<suite name="GraphQL Regression Suite" parallel="classes" thread-count="3" verbose="2">
+
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+
+    <test name="Countries API — Regression">
+        <groups>
+            <run>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="com.graphql.framework.tests.countries"/>
+        </packages>
+    </test>
+
+</suite>

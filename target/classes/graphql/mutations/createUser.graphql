@@ -1,0 +1,9 @@
+mutation CreateUser($name: String!, $email: String!, $role: String) {
+  createUser(input: { name: $name, email: $email, role: $role }) {
+    id
+    name
+    email
+    role
+    createdAt
+  }
+}

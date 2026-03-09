@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-09T15:13:18 IST" name="GraphQL API Test Suite" finished-at="2026-03-09T15:13:24 IST" duration-ms="6331">
+    <groups>
+      <group name="smoke1">
+        <method signature="ContinentQueryTest.shouldFetchEuropeWithCountries()[pri:0, instance:com.graphql.framework.tests.countries.ContinentQueryTest@3d7fb838]" name="shouldFetchEuropeWithCountries" class="com.graphql.framework.tests.countries.ContinentQueryTest"/>
+        <method signature="CountriesErrorHandlingTest.shouldReturnErrorForNonExistentField()[pri:0, instance:com.graphql.framework.tests.countries.CountriesErrorHandlingTest@272ce069]" name="shouldReturnErrorForNonExistentField" class="com.graphql.framework.tests.countries.CountriesErrorHandlingTest"/>
+      </group> <!-- smoke1 -->
+      <group name="regression">
+        <method signature="ContinentQueryTest.shouldFetchEuropeWithCountries()[pri:0, instance:com.graphql.framework.tests.countries.ContinentQueryTest@3d7fb838]" name="shouldFetchEuropeWithCountries" class="com.graphql.framework.tests.countries.ContinentQueryTest"/>
+        <method signature="CountriesErrorHandlingTest.shouldReturnErrorForNonExistentField()[pri:0, instance:com.graphql.framework.tests.countries.CountriesErrorHandlingTest@272ce069]" name="shouldReturnErrorForNonExistentField" class="com.graphql.framework.tests.countries.CountriesErrorHandlingTest"/>
+      </group> <!-- regression -->
+    </groups>
+    <test started-at="2026-03-09T15:13:18 IST" name="Countries API Tests" finished-at="2026-03-09T15:13:24 IST" duration-ms="6331">
+      <class name="com.graphql.framework.tests.countries.CountriesErrorHandlingTest">
+        <test-method is-config="true" signature="suiteSetUp()[pri:0, instance:com.graphql.framework.tests.countries.CountriesErrorHandlingTest@272ce069]" started-at="2026-03-09T15:13:18 IST" name="suiteSetUp" finished-at="2026-03-09T15:13:18 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- suiteSetUp -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.graphql.framework.tests.countries.CountriesErrorHandlingTest@272ce069]" started-at="2026-03-09T15:13:18 IST" name="setUp" finished-at="2026-03-09T15:13:18 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.graphql.framework.tests.countries.CountriesErrorHandlingTest.shouldReturnErrorForNonExistentField()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="shouldReturnErrorForNonExistentField()[pri:0, instance:com.graphql.framework.tests.countries.CountriesErrorHandlingTest@272ce069]" started-at="2026-03-09T15:13:18 IST" name="shouldReturnErrorForNonExistentField" description="Should return an error for a non-existent field" finished-at="2026-03-09T15:13:24 IST" duration-ms="6209" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldReturnErrorForNonExistentField -->
+        <test-method is-config="true" signature="tearDown(java.lang.reflect.Method)[pri:0, instance:com.graphql.framework.tests.countries.CountriesErrorHandlingTest@272ce069]" started-at="2026-03-09T15:13:24 IST" name="tearDown" finished-at="2026-03-09T15:13:24 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.graphql.framework.tests.countries.CountriesErrorHandlingTest.shouldReturnErrorForNonExistentField()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="baseSuiteTearDown()[pri:0, instance:com.graphql.framework.tests.countries.CountriesErrorHandlingTest@272ce069]" started-at="2026-03-09T15:13:24 IST" name="baseSuiteTearDown" finished-at="2026-03-09T15:13:24 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- baseSuiteTearDown -->
+      </class> <!-- com.graphql.framework.tests.countries.CountriesErrorHandlingTest -->
+      <class name="com.graphql.framework.tests.countries.ContinentQueryTest">
+        <test-method is-config="true" signature="suiteSetUp()[pri:0, instance:com.graphql.framework.tests.countries.ContinentQueryTest@3d7fb838]" started-at="2026-03-09T15:13:18 IST" name="suiteSetUp" finished-at="2026-03-09T15:13:18 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- suiteSetUp -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.graphql.framework.tests.countries.ContinentQueryTest@3d7fb838]" started-at="2026-03-09T15:13:18 IST" name="setUp" finished-at="2026-03-09T15:13:18 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.graphql.framework.tests.countries.ContinentQueryTest.shouldFetchEuropeWithCountries()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="shouldFetchEuropeWithCountries()[pri:0, instance:com.graphql.framework.tests.countries.ContinentQueryTest@3d7fb838]" started-at="2026-03-09T15:13:18 IST" name="shouldFetchEuropeWithCountries" description="Should fetch Europe and validate it has more than 30 countries" finished-at="2026-03-09T15:13:24 IST" duration-ms="6269" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldFetchEuropeWithCountries -->
+        <test-method is-config="true" signature="tearDown(java.lang.reflect.Method)[pri:0, instance:com.graphql.framework.tests.countries.ContinentQueryTest@3d7fb838]" started-at="2026-03-09T15:13:24 IST" name="tearDown" finished-at="2026-03-09T15:13:24 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.graphql.framework.tests.countries.ContinentQueryTest.shouldFetchEuropeWithCountries()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="baseSuiteTearDown()[pri:0, instance:com.graphql.framework.tests.countries.ContinentQueryTest@3d7fb838]" started-at="2026-03-09T15:13:24 IST" name="baseSuiteTearDown" finished-at="2026-03-09T15:13:24 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- baseSuiteTearDown -->
+      </class> <!-- com.graphql.framework.tests.countries.ContinentQueryTest -->
+    </test> <!-- Countries API Tests -->
+  </suite> <!-- GraphQL API Test Suite -->
+</testng-results>

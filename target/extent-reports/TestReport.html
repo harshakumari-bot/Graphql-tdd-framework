@@ -1,0 +1,4042 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>GraphQL Framework — Test Results</title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@ce8b10435bcbae260c334c0d0c6b61d2c19b6168/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa -report dark">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">GraphQL API Test Report</span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Mar 6, 2026 04:22:17 pm</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('category-view')">
+<a id="nav-category" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-tag"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
+<a class="dropdown-item" status="fail" href="#"><span>Fail</span><span class="status danger"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-tag"></i></a>
+<ul id="tag-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" href="#">regression</a><a class="dropdown-item" href="#">smoke</a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="pass" test-id="3"
+          author=""
+          tag="regression smoke"
+          device="">
+          <div class="test-detail">
+            <p class="name">Should fetch United States by code US</p>
+            <p class="text-sm">
+              <span>4:22:17 pm</span> / <span>00:00:00:759</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Should fetch United States by code US</h5>
+<span class='badge badge-success'>03.06.2026 4:22:17 pm</span>
+<span class='badge badge-danger'>03.06.2026 4:22:18 pm</span>
+<span class='badge badge-default'>00:00:00:759</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">regression</span>
+<span class="badge badge-pill badge-default">smoke</span></div>
+<div class="m-t-10 m-l-5">Class: CountryQueryTest</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:17 pm</td>
+        <td>
+          Test started
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:17 pm</td>
+        <td>
+          Executing GraphQL query: <b>getCountry.graphql</b>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Method:</b> POST &nbsp;|&nbsp; <b>URI:</b> https://countries.trevorblades.com/graphql
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Request Headers:</b><br>&nbsp;&nbsp;Accept: application/json, application/javascript, text/javascript, text/json<br>&nbsp;&nbsp;Content-Type: application/json<br>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Request Body:</b><pre>{"variables":{"code":"US"},"query":"query GetCountry($code: ID!) {\n  country(code: $code) {\n    code\n    name\n    native\n    capital\n    currency\n    emoji\n    phone\n    continent {\n      code\n      name\n    }\n    languages {\n      code\n      name\n    }\n  }\n}\n"}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Response Status:</b> 200 &nbsp;|&nbsp; <b>Time:</b> 425ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Response Body:</b><pre>{
+    "data": {
+        "country": {
+            "code": "US",
+            "native": "United States",
+            "capital": "Washington D.C.",
+            "currency": "USD,USN,USS",
+            "emoji": "🇺🇸",
+            "phone": "1",
+            "continent": {
+                "code": "NA",
+                "name": "North America"
+            },
+            "languages": [
+                {
+                    "code": "en",
+                    "name": "English"
+                }
+            ],
+            "name": "United States"
+        }
+    }
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Response Status:</b> 200 | <b>Time:</b> 425ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Status code is 200
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          No GraphQL errors present
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Response contains data
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Field 'data.country.code' equals 'US'
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Field 'data.country.name' equals 'United States'
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Field 'data.country.capital' equals 'Washington D.C.'
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Field 'data.country.emoji' is not null
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Field 'data.country.phone' is not null
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Test PASSED: shouldFetchUnitedStates
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="4"
+          author=""
+          tag="smoke"
+          device="">
+          <div class="test-detail">
+            <p class="name">Should validate user field values</p>
+            <p class="text-sm">
+              <span>4:22:17 pm</span> / <span>00:00:00:891</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">Should validate user field values</h5>
+<span class='badge badge-success'>03.06.2026 4:22:17 pm</span>
+<span class='badge badge-danger'>03.06.2026 4:22:18 pm</span>
+<span class='badge badge-default'>00:00:00:891</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">smoke</span></div>
+<div class="m-t-10 m-l-5">Class: UserQueryTest</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:17 pm</td>
+        <td>
+          Test started
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:17 pm</td>
+        <td>
+          Executing GraphQL query: <b>getUser.graphql</b>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Method:</b> POST &nbsp;|&nbsp; <b>URI:</b> https://countries.trevorblades.com/graphql
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Request Headers:</b><br>&nbsp;&nbsp;Accept: application/json, application/javascript, text/javascript, text/json<br>&nbsp;&nbsp;Content-Type: application/json<br>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Request Body:</b><pre>{"variables":{"id":"1"},"query":"query GetUser($id: ID!) {\n  user(id: $id) {\n    id\n    name\n    email\n    role\n    createdAt\n  }\n}\n"}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Response Status:</b> 200 &nbsp;|&nbsp; <b>Time:</b> 590ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Response Body:</b><pre>{
+    "errors": [
+        {
+            "message": "Cannot query field \"user\" on type \"Query\".",
+            "locations": [
+                {
+                    "line": 2,
+                    "column": 3
+                }
+            ],
+            "extensions": {
+                "code": "GRAPHQL_VALIDATION_FAILED"
+            }
+        }
+    ]
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Response Status:</b> 200 | <b>Time:</b> 590ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Test FAILED: Expected response to contain 'data' but it was null expected object to not be null
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="5"
+          author=""
+          tag="regression smoke"
+          device="">
+          <div class="test-detail">
+            <p class="name">Should fetch France using the GraphQLRequest builder</p>
+            <p class="text-sm">
+              <span>4:22:17 pm</span> / <span>00:00:00:759</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Should fetch France using the GraphQLRequest builder</h5>
+<span class='badge badge-success'>03.06.2026 4:22:17 pm</span>
+<span class='badge badge-danger'>03.06.2026 4:22:18 pm</span>
+<span class='badge badge-default'>00:00:00:759</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">regression</span>
+<span class="badge badge-pill badge-default">smoke</span></div>
+<div class="m-t-10 m-l-5">Class: CountryQueryTest</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:17 pm</td>
+        <td>
+          Test started
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Method:</b> POST &nbsp;|&nbsp; <b>URI:</b> https://countries.trevorblades.com/graphql
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Request Headers:</b><br>&nbsp;&nbsp;Accept: application/json, application/javascript, text/javascript, text/json<br>&nbsp;&nbsp;Content-Type: application/json<br>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Request Body:</b><pre>{"variables":{"code":"FR"},"query":"query GetCountry($code: ID!) { country(code: $code) { name capital currency continent { name } } }","operationName":"GetCountry"}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Response Status:</b> 200 &nbsp;|&nbsp; <b>Time:</b> 424ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Response Body:</b><pre>{
+    "data": {
+        "country": {
+            "capital": "Paris",
+            "currency": "EUR",
+            "continent": {
+                "name": "Europe"
+            },
+            "name": "France"
+        }
+    }
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Response Status:</b> 200 | <b>Time:</b> 424ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Status code is 200
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          No GraphQL errors present
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Field 'data.country.name' equals 'France'
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Field 'data.country.capital' equals 'Paris'
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Field 'data.country.currency' equals 'EUR'
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Field 'data.country.continent.name' equals 'Europe'
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Test PASSED: shouldFetchFranceUsingRequestBuilder
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="1"
+          author=""
+          tag="regression smoke"
+          device="">
+          <div class="test-detail">
+            <p class="name">Should always return HTTP 200 even when GraphQL errors are present</p>
+            <p class="text-sm">
+              <span>4:22:17 pm</span> / <span>00:00:00:849</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Should always return HTTP 200 even when GraphQL errors are present</h5>
+<span class='badge badge-success'>03.06.2026 4:22:17 pm</span>
+<span class='badge badge-danger'>03.06.2026 4:22:18 pm</span>
+<span class='badge badge-default'>00:00:00:849</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">regression</span>
+<span class="badge badge-pill badge-default">smoke</span></div>
+<div class="m-t-10 m-l-5">Class: CountriesErrorHandlingTest</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:17 pm</td>
+        <td>
+          Test started
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Method:</b> POST &nbsp;|&nbsp; <b>URI:</b> https://countries.trevorblades.com/graphql
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Request Headers:</b><br>&nbsp;&nbsp;Accept: application/json, application/javascript, text/javascript, text/json<br>&nbsp;&nbsp;Content-Type: application/json<br>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Request Body:</b><pre>{"query":"{ country(code: \"AU\") { doesNotExist } }"}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Response Status:</b> 200 &nbsp;|&nbsp; <b>Time:</b> 548ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Response Body:</b><pre>{
+    "errors": [
+        {
+            "message": "Cannot query field \"doesNotExist\" on type \"Country\".",
+            "locations": [
+                {
+                    "line": 3,
+                    "column": 5
+                }
+            ],
+            "extensions": {
+                "code": "GRAPHQL_VALIDATION_FAILED"
+            }
+        }
+    ]
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Response Status:</b> 200 | <b>Time:</b> 548ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          HTTP status: <b>200</b> | Errors present: <b>true</b>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Test PASSED: shouldAlwaysReturnHttp200ForGraphQLErrors
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="2"
+          author=""
+          tag="regression smoke"
+          device="">
+          <div class="test-detail">
+            <p class="name">Should fetch all countries — list size exceeds 200</p>
+            <p class="text-sm">
+              <span>4:22:17 pm</span> / <span>00:00:00:917</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Should fetch all countries — list size exceeds 200</h5>
+<span class='badge badge-success'>03.06.2026 4:22:17 pm</span>
+<span class='badge badge-danger'>03.06.2026 4:22:18 pm</span>
+<span class='badge badge-default'>00:00:00:917</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">regression</span>
+<span class="badge badge-pill badge-default">smoke</span></div>
+<div class="m-t-10 m-l-5">Class: CountryQueryTest</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:17 pm</td>
+        <td>
+          Test started
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:17 pm</td>
+        <td>
+          Executing GraphQL query: <b>getCountries.graphql</b>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Method:</b> POST &nbsp;|&nbsp; <b>URI:</b> https://countries.trevorblades.com/graphql
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Request Headers:</b><br>&nbsp;&nbsp;Accept: application/json, application/javascript, text/javascript, text/json<br>&nbsp;&nbsp;Content-Type: application/json<br>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Request Body:</b><pre>{"query":"query GetCountries {\n  countries {\n    code\n    name\n    capital\n    currency\n    continent {\n      code\n    }\n  }\n}\n"}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Response Status:</b> 200 &nbsp;|&nbsp; <b>Time:</b> 425ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Response Body:</b><pre>{
+    "data": {
+        "countries": [
+            {
+                "code": "AD",
+                "capital": "Andorra la Vella",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Andorra"
+            },
+            {
+                "code": "AE",
+                "capital": "Abu Dhabi",
+                "currency": "AED",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "United Arab Emirates"
+            },
+            {
+                "code": "AF",
+                "capital": "Kabul",
+                "currency": "AFN",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Afghanistan"
+            },
+            {
+                "code": "AG",
+                "capital": "Saint John's",
+                "currency": "XCD",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Antigua and Barbuda"
+            },
+            {
+                "code": "AI",
+                "capital": "The Valley",
+                "currency": "XCD",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Anguilla"
+            },
+            {
+                "code": "AL",
+                "capital": "Tirana",
+                "currency": "ALL",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Albania"
+            },
+            {
+                "code": "AM",
+                "capital": "Yerevan",
+                "currency": "AMD",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Armenia"
+            },
+            {
+                "code": "AO",
+                "capital": "Luanda",
+                "currency": "AOA",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Angola"
+            },
+            {
+                "code": "AQ",
+                "capital": null,
+                "currency": null,
+                "continent": {
+                    "code": "AN"
+                },
+                "name": "Antarctica"
+            },
+            {
+                "code": "AR",
+                "capital": "Buenos Aires",
+                "currency": "ARS",
+                "continent": {
+                    "code": "SA"
+                },
+                "name": "Argentina"
+            },
+            {
+                "code": "AS",
+                "capital": "Pago Pago",
+                "currency": "USD",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "American Samoa"
+            },
+            {
+                "code": "AT",
+                "capital": "Vienna",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Austria"
+            },
+            {
+                "code": "AU",
+                "capital": "Canberra",
+                "currency": "AUD",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "Australia"
+            },
+            {
+                "code": "AW",
+                "capital": "Oranjestad",
+                "currency": "AWG",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Aruba"
+            },
+            {
+                "code": "AX",
+                "capital": "Mariehamn",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Åland"
+            },
+            {
+                "code": "AZ",
+                "capital": "Baku",
+                "currency": "AZN",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Azerbaijan"
+            },
+            {
+                "code": "BA",
+                "capital": "Sarajevo",
+                "currency": "BAM",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Bosnia and Herzegovina"
+            },
+            {
+                "code": "BB",
+                "capital": "Bridgetown",
+                "currency": "BBD",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Barbados"
+            },
+            {
+                "code": "BD",
+                "capital": "Dhaka",
+                "currency": "BDT",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Bangladesh"
+            },
+            {
+                "code": "BE",
+                "capital": "Brussels",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Belgium"
+            },
+            {
+                "code": "BF",
+                "capital": "Ouagadougou",
+                "currency": "XOF",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Burkina Faso"
+            },
+            {
+                "code": "BG",
+                "capital": "Sofia",
+                "currency": "BGN",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Bulgaria"
+            },
+            {
+                "code": "BH",
+                "capital": "Manama",
+                "currency": "BHD",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Bahrain"
+            },
+            {
+                "code": "BI",
+                "capital": "Bujumbura",
+                "currency": "BIF",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Burundi"
+            },
+            {
+                "code": "BJ",
+                "capital": "Porto-Novo",
+                "currency": "XOF",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Benin"
+            },
+            {
+                "code": "BL",
+                "capital": "Gustavia",
+                "currency": "EUR",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Saint Barthélemy"
+            },
+            {
+                "code": "BM",
+                "capital": "Hamilton",
+                "currency": "BMD",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Bermuda"
+            },
+            {
+                "code": "BN",
+                "capital": "Bandar Seri Begawan",
+                "currency": "BND",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Brunei"
+            },
+            {
+                "code": "BO",
+                "capital": "Sucre",
+                "currency": "BOB,BOV",
+                "continent": {
+                    "code": "SA"
+                },
+                "name": "Bolivia"
+            },
+            {
+                "code": "BQ",
+                "capital": "Kralendijk",
+                "currency": "USD",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Bonaire"
+            },
+            {
+                "code": "BR",
+                "capital": "Brasília",
+                "currency": "BRL",
+                "continent": {
+                    "code": "SA"
+                },
+                "name": "Brazil"
+            },
+            {
+                "code": "BS",
+                "capital": "Nassau",
+                "currency": "BSD",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Bahamas"
+            },
+            {
+                "code": "BT",
+                "capital": "Thimphu",
+                "currency": "BTN,INR",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Bhutan"
+            },
+            {
+                "code": "BV",
+                "capital": null,
+                "currency": "NOK",
+                "continent": {
+                    "code": "AN"
+                },
+                "name": "Bouvet Island"
+            },
+            {
+                "code": "BW",
+                "capital": "Gaborone",
+                "currency": "BWP",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Botswana"
+            },
+            {
+                "code": "BY",
+                "capital": "Minsk",
+                "currency": "BYN",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Belarus"
+            },
+            {
+                "code": "BZ",
+                "capital": "Belmopan",
+                "currency": "BZD",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Belize"
+            },
+            {
+                "code": "CA",
+                "capital": "Ottawa",
+                "currency": "CAD",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Canada"
+            },
+            {
+                "code": "CC",
+                "capital": "West Island",
+                "currency": "AUD",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Cocos [Keeling] Islands"
+            },
+            {
+                "code": "CD",
+                "capital": "Kinshasa",
+                "currency": "CDF",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Democratic Republic of the Congo"
+            },
+            {
+                "code": "CF",
+                "capital": "Bangui",
+                "currency": "XAF",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Central African Republic"
+            },
+            {
+                "code": "CG",
+                "capital": "Brazzaville",
+                "currency": "XAF",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Republic of the Congo"
+            },
+            {
+                "code": "CH",
+                "capital": "Bern",
+                "currency": "CHE,CHF,CHW",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Switzerland"
+            },
+            {
+                "code": "CI",
+                "capital": "Yamoussoukro",
+                "currency": "XOF",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Ivory Coast"
+            },
+            {
+                "code": "CK",
+                "capital": "Avarua",
+                "currency": "NZD",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "Cook Islands"
+            },
+            {
+                "code": "CL",
+                "capital": "Santiago",
+                "currency": "CLF,CLP",
+                "continent": {
+                    "code": "SA"
+                },
+                "name": "Chile"
+            },
+            {
+                "code": "CM",
+                "capital": "Yaoundé",
+                "currency": "XAF",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Cameroon"
+            },
+            {
+                "code": "CN",
+                "capital": "Beijing",
+                "currency": "CNY",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "China"
+            },
+            {
+                "code": "CO",
+                "capital": "Bogotá",
+                "currency": "COP",
+                "continent": {
+                    "code": "SA"
+                },
+                "name": "Colombia"
+            },
+            {
+                "code": "CR",
+                "capital": "San José",
+                "currency": "CRC",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Costa Rica"
+            },
+            {
+                "code": "CU",
+                "capital": "Havana",
+                "currency": "CUC,CUP",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Cuba"
+            },
+            {
+                "code": "CV",
+                "capital": "Praia",
+                "currency": "CVE",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Cape Verde"
+            },
+            {
+                "code": "CW",
+                "capital": "Willemstad",
+                "currency": "ANG",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Curacao"
+            },
+            {
+                "code": "CX",
+                "capital": "Flying Fish Cove",
+                "currency": "AUD",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Christmas Island"
+            },
+            {
+                "code": "CY",
+                "capital": "Nicosia",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Cyprus"
+            },
+            {
+                "code": "CZ",
+                "capital": "Prague",
+                "currency": "CZK",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Czech Republic"
+            },
+            {
+                "code": "DE",
+                "capital": "Berlin",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Germany"
+            },
+            {
+                "code": "DJ",
+                "capital": "Djibouti",
+                "currency": "DJF",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Djibouti"
+            },
+            {
+                "code": "DK",
+                "capital": "Copenhagen",
+                "currency": "DKK",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Denmark"
+            },
+            {
+                "code": "DM",
+                "capital": "Roseau",
+                "currency": "XCD",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Dominica"
+            },
+            {
+                "code": "DO",
+                "capital": "Santo Domingo",
+                "currency": "DOP",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Dominican Republic"
+            },
+            {
+                "code": "DZ",
+                "capital": "Algiers",
+                "currency": "DZD",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Algeria"
+            },
+            {
+                "code": "EC",
+                "capital": "Quito",
+                "currency": "USD",
+                "continent": {
+                    "code": "SA"
+                },
+                "name": "Ecuador"
+            },
+            {
+                "code": "EE",
+                "capital": "Tallinn",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Estonia"
+            },
+            {
+                "code": "EG",
+                "capital": "Cairo",
+                "currency": "EGP",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Egypt"
+            },
+            {
+                "code": "EH",
+                "capital": "El Aaiún",
+                "currency": "MAD,DZD,MRU",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Western Sahara"
+            },
+            {
+                "code": "ER",
+                "capital": "Asmara",
+                "currency": "ERN",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Eritrea"
+            },
+            {
+                "code": "ES",
+                "capital": "Madrid",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Spain"
+            },
+            {
+                "code": "ET",
+                "capital": "Addis Ababa",
+                "currency": "ETB",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Ethiopia"
+            },
+            {
+                "code": "FI",
+                "capital": "Helsinki",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Finland"
+            },
+            {
+                "code": "FJ",
+                "capital": "Suva",
+                "currency": "FJD",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "Fiji"
+            },
+            {
+                "code": "FK",
+                "capital": "Stanley",
+                "currency": "FKP",
+                "continent": {
+                    "code": "SA"
+                },
+                "name": "Falkland Islands"
+            },
+            {
+                "code": "FM",
+                "capital": "Palikir",
+                "currency": "USD",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "Micronesia"
+            },
+            {
+                "code": "FO",
+                "capital": "Tórshavn",
+                "currency": "DKK",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Faroe Islands"
+            },
+            {
+                "code": "FR",
+                "capital": "Paris",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "France"
+            },
+            {
+                "code": "GA",
+                "capital": "Libreville",
+                "currency": "XAF",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Gabon"
+            },
+            {
+                "code": "GB",
+                "capital": "London",
+                "currency": "GBP",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "United Kingdom"
+            },
+            {
+                "code": "GD",
+                "capital": "St. George's",
+                "currency": "XCD",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Grenada"
+            },
+            {
+                "code": "GE",
+                "capital": "Tbilisi",
+                "currency": "GEL",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Georgia"
+            },
+            {
+                "code": "GF",
+                "capital": "Cayenne",
+                "currency": "EUR",
+                "continent": {
+                    "code": "SA"
+                },
+                "name": "French Guiana"
+            },
+            {
+                "code": "GG",
+                "capital": "St. Peter Port",
+                "currency": "GBP",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Guernsey"
+            },
+            {
+                "code": "GH",
+                "capital": "Accra",
+                "currency": "GHS",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Ghana"
+            },
+            {
+                "code": "GI",
+                "capital": "Gibraltar",
+                "currency": "GIP",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Gibraltar"
+            },
+            {
+                "code": "GL",
+                "capital": "Nuuk",
+                "currency": "DKK",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Greenland"
+            },
+            {
+                "code": "GM",
+                "capital": "Banjul",
+                "currency": "GMD",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Gambia"
+            },
+            {
+                "code": "GN",
+                "capital": "Conakry",
+                "currency": "GNF",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Guinea"
+            },
+            {
+                "code": "GP",
+                "capital": "Basse-Terre",
+                "currency": "EUR",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Guadeloupe"
+            },
+            {
+                "code": "GQ",
+                "capital": "Malabo",
+                "currency": "XAF",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Equatorial Guinea"
+            },
+            {
+                "code": "GR",
+                "capital": "Athens",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Greece"
+            },
+            {
+                "code": "GS",
+                "capital": "King Edward Point",
+                "currency": "GBP",
+                "continent": {
+                    "code": "AN"
+                },
+                "name": "South Georgia and the South Sandwich Islands"
+            },
+            {
+                "code": "GT",
+                "capital": "Guatemala City",
+                "currency": "GTQ",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Guatemala"
+            },
+            {
+                "code": "GU",
+                "capital": "Hagåtña",
+                "currency": "USD",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "Guam"
+            },
+            {
+                "code": "GW",
+                "capital": "Bissau",
+                "currency": "XOF",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Guinea-Bissau"
+            },
+            {
+                "code": "GY",
+                "capital": "Georgetown",
+                "currency": "GYD",
+                "continent": {
+                    "code": "SA"
+                },
+                "name": "Guyana"
+            },
+            {
+                "code": "HK",
+                "capital": "City of Victoria",
+                "currency": "HKD",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Hong Kong"
+            },
+            {
+                "code": "HM",
+                "capital": null,
+                "currency": "AUD",
+                "continent": {
+                    "code": "AN"
+                },
+                "name": "Heard Island and McDonald Islands"
+            },
+            {
+                "code": "HN",
+                "capital": "Tegucigalpa",
+                "currency": "HNL",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Honduras"
+            },
+            {
+                "code": "HR",
+                "capital": "Zagreb",
+                "currency": "HRK",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Croatia"
+            },
+            {
+                "code": "HT",
+                "capital": "Port-au-Prince",
+                "currency": "HTG,USD",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Haiti"
+            },
+            {
+                "code": "HU",
+                "capital": "Budapest",
+                "currency": "HUF",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Hungary"
+            },
+            {
+                "code": "ID",
+                "capital": "Jakarta",
+                "currency": "IDR",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Indonesia"
+            },
+            {
+                "code": "IE",
+                "capital": "Dublin",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Ireland"
+            },
+            {
+                "code": "IL",
+                "capital": "Jerusalem",
+                "currency": "ILS",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Israel"
+            },
+            {
+                "code": "IM",
+                "capital": "Douglas",
+                "currency": "GBP",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Isle of Man"
+            },
+            {
+                "code": "IN",
+                "capital": "New Delhi",
+                "currency": "INR",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "India"
+            },
+            {
+                "code": "IO",
+                "capital": "Diego Garcia",
+                "currency": "USD",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "British Indian Ocean Territory"
+            },
+            {
+                "code": "IQ",
+                "capital": "Baghdad",
+                "currency": "IQD",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Iraq"
+            },
+            {
+                "code": "IR",
+                "capital": "Tehran",
+                "currency": "IRR",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Iran"
+            },
+            {
+                "code": "IS",
+                "capital": "Reykjavik",
+                "currency": "ISK",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Iceland"
+            },
+            {
+                "code": "IT",
+                "capital": "Rome",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Italy"
+            },
+            {
+                "code": "JE",
+                "capital": "Saint Helier",
+                "currency": "GBP",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Jersey"
+            },
+            {
+                "code": "JM",
+                "capital": "Kingston",
+                "currency": "JMD",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Jamaica"
+            },
+            {
+                "code": "JO",
+                "capital": "Amman",
+                "currency": "JOD",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Jordan"
+            },
+            {
+                "code": "JP",
+                "capital": "Tokyo",
+                "currency": "JPY",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Japan"
+            },
+            {
+                "code": "KE",
+                "capital": "Nairobi",
+                "currency": "KES",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Kenya"
+            },
+            {
+                "code": "KG",
+                "capital": "Bishkek",
+                "currency": "KGS",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Kyrgyzstan"
+            },
+            {
+                "code": "KH",
+                "capital": "Phnom Penh",
+                "currency": "KHR",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Cambodia"
+            },
+            {
+                "code": "KI",
+                "capital": "South Tarawa",
+                "currency": "AUD",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "Kiribati"
+            },
+            {
+                "code": "KM",
+                "capital": "Moroni",
+                "currency": "KMF",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Comoros"
+            },
+            {
+                "code": "KN",
+                "capital": "Basseterre",
+                "currency": "XCD",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Saint Kitts and Nevis"
+            },
+            {
+                "code": "KP",
+                "capital": "Pyongyang",
+                "currency": "KPW",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "North Korea"
+            },
+            {
+                "code": "KR",
+                "capital": "Seoul",
+                "currency": "KRW",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "South Korea"
+            },
+            {
+                "code": "KW",
+                "capital": "Kuwait City",
+                "currency": "KWD",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Kuwait"
+            },
+            {
+                "code": "KY",
+                "capital": "George Town",
+                "currency": "KYD",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Cayman Islands"
+            },
+            {
+                "code": "KZ",
+                "capital": "Astana",
+                "currency": "KZT",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Kazakhstan"
+            },
+            {
+                "code": "LA",
+                "capital": "Vientiane",
+                "currency": "LAK",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Laos"
+            },
+            {
+                "code": "LB",
+                "capital": "Beirut",
+                "currency": "LBP",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Lebanon"
+            },
+            {
+                "code": "LC",
+                "capital": "Castries",
+                "currency": "XCD",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Saint Lucia"
+            },
+            {
+                "code": "LI",
+                "capital": "Vaduz",
+                "currency": "CHF",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Liechtenstein"
+            },
+            {
+                "code": "LK",
+                "capital": "Colombo",
+                "currency": "LKR",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Sri Lanka"
+            },
+            {
+                "code": "LR",
+                "capital": "Monrovia",
+                "currency": "LRD",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Liberia"
+            },
+            {
+                "code": "LS",
+                "capital": "Maseru",
+                "currency": "LSL,ZAR",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Lesotho"
+            },
+            {
+                "code": "LT",
+                "capital": "Vilnius",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Lithuania"
+            },
+            {
+                "code": "LU",
+                "capital": "Luxembourg",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Luxembourg"
+            },
+            {
+                "code": "LV",
+                "capital": "Riga",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Latvia"
+            },
+            {
+                "code": "LY",
+                "capital": "Tripoli",
+                "currency": "LYD",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Libya"
+            },
+            {
+                "code": "MA",
+                "capital": "Rabat",
+                "currency": "MAD",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Morocco"
+            },
+            {
+                "code": "MC",
+                "capital": "Monaco",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Monaco"
+            },
+            {
+                "code": "MD",
+                "capital": "Chișinău",
+                "currency": "MDL",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Moldova"
+            },
+            {
+                "code": "ME",
+                "capital": "Podgorica",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Montenegro"
+            },
+            {
+                "code": "MF",
+                "capital": "Marigot",
+                "currency": "EUR",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Saint Martin"
+            },
+            {
+                "code": "MG",
+                "capital": "Antananarivo",
+                "currency": "MGA",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Madagascar"
+            },
+            {
+                "code": "MH",
+                "capital": "Majuro",
+                "currency": "USD",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "Marshall Islands"
+            },
+            {
+                "code": "MK",
+                "capital": "Skopje",
+                "currency": "MKD",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "North Macedonia"
+            },
+            {
+                "code": "ML",
+                "capital": "Bamako",
+                "currency": "XOF",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Mali"
+            },
+            {
+                "code": "MM",
+                "capital": "Naypyidaw",
+                "currency": "MMK",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Myanmar [Burma]"
+            },
+            {
+                "code": "MN",
+                "capital": "Ulan Bator",
+                "currency": "MNT",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Mongolia"
+            },
+            {
+                "code": "MO",
+                "capital": null,
+                "currency": "MOP",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Macao"
+            },
+            {
+                "code": "MP",
+                "capital": "Saipan",
+                "currency": "USD",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "Northern Mariana Islands"
+            },
+            {
+                "code": "MQ",
+                "capital": "Fort-de-France",
+                "currency": "EUR",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Martinique"
+            },
+            {
+                "code": "MR",
+                "capital": "Nouakchott",
+                "currency": "MRU",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Mauritania"
+            },
+            {
+                "code": "MS",
+                "capital": "Plymouth",
+                "currency": "XCD",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Montserrat"
+            },
+            {
+                "code": "MT",
+                "capital": "Valletta",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Malta"
+            },
+            {
+                "code": "MU",
+                "capital": "Port Louis",
+                "currency": "MUR",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Mauritius"
+            },
+            {
+                "code": "MV",
+                "capital": "Malé",
+                "currency": "MVR",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Maldives"
+            },
+            {
+                "code": "MW",
+                "capital": "Lilongwe",
+                "currency": "MWK",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Malawi"
+            },
+            {
+                "code": "MX",
+                "capital": "Mexico City",
+                "currency": "MXN",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Mexico"
+            },
+            {
+                "code": "MY",
+                "capital": "Kuala Lumpur",
+                "currency": "MYR",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Malaysia"
+            },
+            {
+                "code": "MZ",
+                "capital": "Maputo",
+                "currency": "MZN",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Mozambique"
+            },
+            {
+                "code": "NA",
+                "capital": "Windhoek",
+                "currency": "NAD,ZAR",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Namibia"
+            },
+            {
+                "code": "NC",
+                "capital": "Nouméa",
+                "currency": "XPF",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "New Caledonia"
+            },
+            {
+                "code": "NE",
+                "capital": "Niamey",
+                "currency": "XOF",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Niger"
+            },
+            {
+                "code": "NF",
+                "capital": "Kingston",
+                "currency": "AUD",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "Norfolk Island"
+            },
+            {
+                "code": "NG",
+                "capital": "Abuja",
+                "currency": "NGN",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Nigeria"
+            },
+            {
+                "code": "NI",
+                "capital": "Managua",
+                "currency": "NIO",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Nicaragua"
+            },
+            {
+                "code": "NL",
+                "capital": "Amsterdam",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Netherlands"
+            },
+            {
+                "code": "NO",
+                "capital": "Oslo",
+                "currency": "NOK",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Norway"
+            },
+            {
+                "code": "NP",
+                "capital": "Kathmandu",
+                "currency": "NPR",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Nepal"
+            },
+            {
+                "code": "NR",
+                "capital": "Yaren",
+                "currency": "AUD",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "Nauru"
+            },
+            {
+                "code": "NU",
+                "capital": "Alofi",
+                "currency": "NZD",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "Niue"
+            },
+            {
+                "code": "NZ",
+                "capital": "Wellington",
+                "currency": "NZD",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "New Zealand"
+            },
+            {
+                "code": "OM",
+                "capital": "Muscat",
+                "currency": "OMR",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Oman"
+            },
+            {
+                "code": "PA",
+                "capital": "Panama City",
+                "currency": "PAB,USD",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Panama"
+            },
+            {
+                "code": "PE",
+                "capital": "Lima",
+                "currency": "PEN",
+                "continent": {
+                    "code": "SA"
+                },
+                "name": "Peru"
+            },
+            {
+                "code": "PF",
+                "capital": "Papeetē",
+                "currency": "XPF",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "French Polynesia"
+            },
+            {
+                "code": "PG",
+                "capital": "Port Moresby",
+                "currency": "PGK",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "Papua New Guinea"
+            },
+            {
+                "code": "PH",
+                "capital": "Manila",
+                "currency": "PHP",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Philippines"
+            },
+            {
+                "code": "PK",
+                "capital": "Islamabad",
+                "currency": "PKR",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Pakistan"
+            },
+            {
+                "code": "PL",
+                "capital": "Warsaw",
+                "currency": "PLN",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Poland"
+            },
+            {
+                "code": "PM",
+                "capital": "Saint-Pierre",
+                "currency": "EUR",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Saint Pierre and Miquelon"
+            },
+            {
+                "code": "PN",
+                "capital": "Adamstown",
+                "currency": "NZD",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "Pitcairn Islands"
+            },
+            {
+                "code": "PR",
+                "capital": "San Juan",
+                "currency": "USD",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Puerto Rico"
+            },
+            {
+                "code": "PS",
+                "capital": "Ramallah",
+                "currency": "ILS",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Palestine"
+            },
+            {
+                "code": "PT",
+                "capital": "Lisbon",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Portugal"
+            },
+            {
+                "code": "PW",
+                "capital": "Ngerulmud",
+                "currency": "USD",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "Palau"
+            },
+            {
+                "code": "PY",
+                "capital": "Asunción",
+                "currency": "PYG",
+                "continent": {
+                    "code": "SA"
+                },
+                "name": "Paraguay"
+            },
+            {
+                "code": "QA",
+                "capital": "Doha",
+                "currency": "QAR",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Qatar"
+            },
+            {
+                "code": "RE",
+                "capital": "Saint-Denis",
+                "currency": "EUR",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Réunion"
+            },
+            {
+                "code": "RO",
+                "capital": "Bucharest",
+                "currency": "RON",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Romania"
+            },
+            {
+                "code": "RS",
+                "capital": "Belgrade",
+                "currency": "RSD",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Serbia"
+            },
+            {
+                "code": "RU",
+                "capital": "Moscow",
+                "currency": "RUB",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Russia"
+            },
+            {
+                "code": "RW",
+                "capital": "Kigali",
+                "currency": "RWF",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Rwanda"
+            },
+            {
+                "code": "SA",
+                "capital": "Riyadh",
+                "currency": "SAR",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Saudi Arabia"
+            },
+            {
+                "code": "SB",
+                "capital": "Honiara",
+                "currency": "SBD",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "Solomon Islands"
+            },
+            {
+                "code": "SC",
+                "capital": "Victoria",
+                "currency": "SCR",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Seychelles"
+            },
+            {
+                "code": "SD",
+                "capital": "Khartoum",
+                "currency": "SDG",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Sudan"
+            },
+            {
+                "code": "SE",
+                "capital": "Stockholm",
+                "currency": "SEK",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Sweden"
+            },
+            {
+                "code": "SG",
+                "capital": "Singapore",
+                "currency": "SGD",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Singapore"
+            },
+            {
+                "code": "SH",
+                "capital": "Jamestown",
+                "currency": "SHP",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Saint Helena"
+            },
+            {
+                "code": "SI",
+                "capital": "Ljubljana",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Slovenia"
+            },
+            {
+                "code": "SJ",
+                "capital": "Longyearbyen",
+                "currency": "NOK",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Svalbard and Jan Mayen"
+            },
+            {
+                "code": "SK",
+                "capital": "Bratislava",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Slovakia"
+            },
+            {
+                "code": "SL",
+                "capital": "Freetown",
+                "currency": "SLL",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Sierra Leone"
+            },
+            {
+                "code": "SM",
+                "capital": "City of San Marino",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "San Marino"
+            },
+            {
+                "code": "SN",
+                "capital": "Dakar",
+                "currency": "XOF",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Senegal"
+            },
+            {
+                "code": "SO",
+                "capital": "Mogadishu",
+                "currency": "SOS",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Somalia"
+            },
+            {
+                "code": "SR",
+                "capital": "Paramaribo",
+                "currency": "SRD",
+                "continent": {
+                    "code": "SA"
+                },
+                "name": "Suriname"
+            },
+            {
+                "code": "SS",
+                "capital": "Juba",
+                "currency": "SSP",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "South Sudan"
+            },
+            {
+                "code": "ST",
+                "capital": "São Tomé",
+                "currency": "STN",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "São Tomé and Príncipe"
+            },
+            {
+                "code": "SV",
+                "capital": "San Salvador",
+                "currency": "SVC,USD",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "El Salvador"
+            },
+            {
+                "code": "SX",
+                "capital": "Philipsburg",
+                "currency": "ANG",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Sint Maarten"
+            },
+            {
+                "code": "SY",
+                "capital": "Damascus",
+                "currency": "SYP",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Syria"
+            },
+            {
+                "code": "SZ",
+                "capital": "Lobamba",
+                "currency": "SZL",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Swaziland"
+            },
+            {
+                "code": "TC",
+                "capital": "Cockburn Town",
+                "currency": "USD",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Turks and Caicos Islands"
+            },
+            {
+                "code": "TD",
+                "capital": "N'Djamena",
+                "currency": "XAF",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Chad"
+            },
+            {
+                "code": "TF",
+                "capital": "Port-aux-Français",
+                "currency": "EUR",
+                "continent": {
+                    "code": "AN"
+                },
+                "name": "French Southern Territories"
+            },
+            {
+                "code": "TG",
+                "capital": "Lomé",
+                "currency": "XOF",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Togo"
+            },
+            {
+                "code": "TH",
+                "capital": "Bangkok",
+                "currency": "THB",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Thailand"
+            },
+            {
+                "code": "TJ",
+                "capital": "Dushanbe",
+                "currency": "TJS",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Tajikistan"
+            },
+            {
+                "code": "TK",
+                "capital": "Fakaofo",
+                "currency": "NZD",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "Tokelau"
+            },
+            {
+                "code": "TL",
+                "capital": "Dili",
+                "currency": "USD",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "East Timor"
+            },
+            {
+                "code": "TM",
+                "capital": "Ashgabat",
+                "currency": "TMT",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Turkmenistan"
+            },
+            {
+                "code": "TN",
+                "capital": "Tunis",
+                "currency": "TND",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Tunisia"
+            },
+            {
+                "code": "TO",
+                "capital": "Nuku'alofa",
+                "currency": "TOP",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "Tonga"
+            },
+            {
+                "code": "TR",
+                "capital": "Ankara",
+                "currency": "TRY",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Turkey"
+            },
+            {
+                "code": "TT",
+                "capital": "Port of Spain",
+                "currency": "TTD",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Trinidad and Tobago"
+            },
+            {
+                "code": "TV",
+                "capital": "Funafuti",
+                "currency": "AUD",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "Tuvalu"
+            },
+            {
+                "code": "TW",
+                "capital": "Taipei",
+                "currency": "TWD",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Taiwan"
+            },
+            {
+                "code": "TZ",
+                "capital": "Dodoma",
+                "currency": "TZS",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Tanzania"
+            },
+            {
+                "code": "UA",
+                "capital": "Kyiv",
+                "currency": "UAH",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Ukraine"
+            },
+            {
+                "code": "UG",
+                "capital": "Kampala",
+                "currency": "UGX",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Uganda"
+            },
+            {
+                "code": "UM",
+                "capital": null,
+                "currency": "USD",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "U.S. Minor Outlying Islands"
+            },
+            {
+                "code": "US",
+                "capital": "Washington D.C.",
+                "currency": "USD,USN,USS",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "United States"
+            },
+            {
+                "code": "UY",
+                "capital": "Montevideo",
+                "currency": "UYI,UYU",
+                "continent": {
+                    "code": "SA"
+                },
+                "name": "Uruguay"
+            },
+            {
+                "code": "UZ",
+                "capital": "Tashkent",
+                "currency": "UZS",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Uzbekistan"
+            },
+            {
+                "code": "VA",
+                "capital": "Vatican City",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Vatican City"
+            },
+            {
+                "code": "VC",
+                "capital": "Kingstown",
+                "currency": "XCD",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "Saint Vincent and the Grenadines"
+            },
+            {
+                "code": "VE",
+                "capital": "Caracas",
+                "currency": "VES",
+                "continent": {
+                    "code": "SA"
+                },
+                "name": "Venezuela"
+            },
+            {
+                "code": "VG",
+                "capital": "Road Town",
+                "currency": "USD",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "British Virgin Islands"
+            },
+            {
+                "code": "VI",
+                "capital": "Charlotte Amalie",
+                "currency": "USD",
+                "continent": {
+                    "code": "NA"
+                },
+                "name": "U.S. Virgin Islands"
+            },
+            {
+                "code": "VN",
+                "capital": "Hanoi",
+                "currency": "VND",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Vietnam"
+            },
+            {
+                "code": "VU",
+                "capital": "Port Vila",
+                "currency": "VUV",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "Vanuatu"
+            },
+            {
+                "code": "WF",
+                "capital": "Mata-Utu",
+                "currency": "XPF",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "Wallis and Futuna"
+            },
+            {
+                "code": "WS",
+                "capital": "Apia",
+                "currency": "WST",
+                "continent": {
+                    "code": "OC"
+                },
+                "name": "Samoa"
+            },
+            {
+                "code": "XK",
+                "capital": "Pristina",
+                "currency": "EUR",
+                "continent": {
+                    "code": "EU"
+                },
+                "name": "Kosovo"
+            },
+            {
+                "code": "YE",
+                "capital": "Sana'a",
+                "currency": "YER",
+                "continent": {
+                    "code": "AS"
+                },
+                "name": "Yemen"
+            },
+            {
+                "code": "YT",
+                "capital": "Mamoudzou",
+                "currency": "EUR",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Mayotte"
+            },
+            {
+                "code": "ZA",
+                "capital": "Pretoria",
+                "currency": "ZAR",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "South Africa"
+            },
+            {
+                "code": "ZM",
+                "capital": "Lusaka",
+                "currency": "ZMW",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Zambia"
+            },
+            {
+                "code": "ZW",
+                "capital": "Harare",
+                "currency": "USD,ZAR,BWP,GBP,AUD,CNY,INR,JPY",
+                "continent": {
+                    "code": "AF"
+                },
+                "name": "Zimbabwe"
+            }
+        ]
+    }
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Response Status:</b> 200 | <b>Time:</b> 425ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Status code is 200
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          No GraphQL errors present
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Response contains data
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Data key 'countries' exists
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Total countries returned: <b>250</b>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Test PASSED: shouldFetchAllCountries
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="6"
+          author=""
+          tag="regression smoke"
+          device="">
+          <div class="test-detail">
+            <p class="name">Should return an error for a non-existent field</p>
+            <p class="text-sm">
+              <span>4:22:18 pm</span> / <span>00:00:00:343</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Should return an error for a non-existent field</h5>
+<span class='badge badge-success'>03.06.2026 4:22:18 pm</span>
+<span class='badge badge-danger'>03.06.2026 4:22:18 pm</span>
+<span class='badge badge-default'>00:00:00:343</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=6</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">regression</span>
+<span class="badge badge-pill badge-default">smoke</span></div>
+<div class="m-t-10 m-l-5">Class: CountriesErrorHandlingTest</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Test started
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Method:</b> POST &nbsp;|&nbsp; <b>URI:</b> https://countries.trevorblades.com/graphql
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Request Headers:</b><br>&nbsp;&nbsp;Accept: application/json, application/javascript, text/javascript, text/json<br>&nbsp;&nbsp;Content-Type: application/json<br>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Request Body:</b><pre>{"query":"{ country(code: \"US\") { nonExistentField } }"}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Response Status:</b> 200 &nbsp;|&nbsp; <b>Time:</b> 332ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Response Body:</b><pre>{
+    "errors": [
+        {
+            "message": "Cannot query field \"nonExistentField\" on type \"Country\".",
+            "locations": [
+                {
+                    "line": 3,
+                    "column": 5
+                }
+            ],
+            "extensions": {
+                "code": "GRAPHQL_VALIDATION_FAILED"
+            }
+        }
+    ]
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Response Status:</b> 200 | <b>Time:</b> 332ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Status code is 200
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          GraphQL errors are present
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Error received: <b>Cannot query field "nonExistentField" on type "Country".</b>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Test PASSED: shouldReturnErrorForNonExistentField
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="7"
+          author=""
+          tag="regression smoke"
+          device="">
+          <div class="test-detail">
+            <p class="name">Should fetch all 7 continents</p>
+            <p class="text-sm">
+              <span>4:22:18 pm</span> / <span>00:00:00:181</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Should fetch all 7 continents</h5>
+<span class='badge badge-success'>03.06.2026 4:22:18 pm</span>
+<span class='badge badge-danger'>03.06.2026 4:22:18 pm</span>
+<span class='badge badge-default'>00:00:00:181</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=7</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">regression</span>
+<span class="badge badge-pill badge-default">smoke</span></div>
+<div class="m-t-10 m-l-5">Class: ContinentQueryTest</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Test started
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Executing GraphQL query: <b>getContinents.graphql</b>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Method:</b> POST &nbsp;|&nbsp; <b>URI:</b> https://countries.trevorblades.com/graphql
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Request Headers:</b><br>&nbsp;&nbsp;Accept: application/json, application/javascript, text/javascript, text/json<br>&nbsp;&nbsp;Content-Type: application/json<br>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Request Body:</b><pre>{"query":"query GetContinents {\n  continents {\n    code\n    name\n  }\n}\n"}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Response Status:</b> 200 &nbsp;|&nbsp; <b>Time:</b> 173ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Response Body:</b><pre>{
+    "data": {
+        "continents": [
+            {
+                "code": "AF",
+                "name": "Africa"
+            },
+            {
+                "code": "AN",
+                "name": "Antarctica"
+            },
+            {
+                "code": "AS",
+                "name": "Asia"
+            },
+            {
+                "code": "EU",
+                "name": "Europe"
+            },
+            {
+                "code": "NA",
+                "name": "North America"
+            },
+            {
+                "code": "OC",
+                "name": "Oceania"
+            },
+            {
+                "code": "SA",
+                "name": "South America"
+            }
+        ]
+    }
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Response Status:</b> 200 | <b>Time:</b> 173ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Status code is 200
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          No GraphQL errors present
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Response contains data
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Data key 'continents' exists
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Total continents returned: <b>7</b>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Test PASSED: shouldFetchAllSevenContinents
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="8"
+          author=""
+          tag="regression smoke"
+          device="">
+          <div class="test-detail">
+            <p class="name">Should fetch Europe and validate it has more than 30 countries</p>
+            <p class="text-sm">
+              <span>4:22:18 pm</span> / <span>00:00:00:110</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Should fetch Europe and validate it has more than 30 countries</h5>
+<span class='badge badge-success'>03.06.2026 4:22:18 pm</span>
+<span class='badge badge-danger'>03.06.2026 4:22:18 pm</span>
+<span class='badge badge-default'>00:00:00:110</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">regression</span>
+<span class="badge badge-pill badge-default">smoke</span></div>
+<div class="m-t-10 m-l-5">Class: ContinentQueryTest</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Test started
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Executing GraphQL query: <b>getContinent.graphql</b>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Method:</b> POST &nbsp;|&nbsp; <b>URI:</b> https://countries.trevorblades.com/graphql
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Request Headers:</b><br>&nbsp;&nbsp;Accept: application/json, application/javascript, text/javascript, text/json<br>&nbsp;&nbsp;Content-Type: application/json<br>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Request Body:</b><pre>{"variables":{"code":"EU"},"query":"query GetContinent($code: ID!) {\n  continent(code: $code) {\n    code\n    name\n    countries {\n      code\n      name\n    }\n  }\n}\n"}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Response Status:</b> 200 &nbsp;|&nbsp; <b>Time:</b> 101ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Response Body:</b><pre>{
+    "data": {
+        "continent": {
+            "code": "EU",
+            "name": "Europe",
+            "countries": [
+                {
+                    "code": "AD",
+                    "name": "Andorra"
+                },
+                {
+                    "code": "AL",
+                    "name": "Albania"
+                },
+                {
+                    "code": "AT",
+                    "name": "Austria"
+                },
+                {
+                    "code": "AX",
+                    "name": "Åland"
+                },
+                {
+                    "code": "BA",
+                    "name": "Bosnia and Herzegovina"
+                },
+                {
+                    "code": "BE",
+                    "name": "Belgium"
+                },
+                {
+                    "code": "BG",
+                    "name": "Bulgaria"
+                },
+                {
+                    "code": "BY",
+                    "name": "Belarus"
+                },
+                {
+                    "code": "CH",
+                    "name": "Switzerland"
+                },
+                {
+                    "code": "CY",
+                    "name": "Cyprus"
+                },
+                {
+                    "code": "CZ",
+                    "name": "Czech Republic"
+                },
+                {
+                    "code": "DE",
+                    "name": "Germany"
+                },
+                {
+                    "code": "DK",
+                    "name": "Denmark"
+                },
+                {
+                    "code": "EE",
+                    "name": "Estonia"
+                },
+                {
+                    "code": "ES",
+                    "name": "Spain"
+                },
+                {
+                    "code": "FI",
+                    "name": "Finland"
+                },
+                {
+                    "code": "FO",
+                    "name": "Faroe Islands"
+                },
+                {
+                    "code": "FR",
+                    "name": "France"
+                },
+                {
+                    "code": "GB",
+                    "name": "United Kingdom"
+                },
+                {
+                    "code": "GG",
+                    "name": "Guernsey"
+                },
+                {
+                    "code": "GI",
+                    "name": "Gibraltar"
+                },
+                {
+                    "code": "GR",
+                    "name": "Greece"
+                },
+                {
+                    "code": "HR",
+                    "name": "Croatia"
+                },
+                {
+                    "code": "HU",
+                    "name": "Hungary"
+                },
+                {
+                    "code": "IE",
+                    "name": "Ireland"
+                },
+                {
+                    "code": "IM",
+                    "name": "Isle of Man"
+                },
+                {
+                    "code": "IS",
+                    "name": "Iceland"
+                },
+                {
+                    "code": "IT",
+                    "name": "Italy"
+                },
+                {
+                    "code": "JE",
+                    "name": "Jersey"
+                },
+                {
+                    "code": "LI",
+                    "name": "Liechtenstein"
+                },
+                {
+                    "code": "LT",
+                    "name": "Lithuania"
+                },
+                {
+                    "code": "LU",
+                    "name": "Luxembourg"
+                },
+                {
+                    "code": "LV",
+                    "name": "Latvia"
+                },
+                {
+                    "code": "MC",
+                    "name": "Monaco"
+                },
+                {
+                    "code": "MD",
+                    "name": "Moldova"
+                },
+                {
+                    "code": "ME",
+                    "name": "Montenegro"
+                },
+                {
+                    "code": "MK",
+                    "name": "North Macedonia"
+                },
+                {
+                    "code": "MT",
+                    "name": "Malta"
+                },
+                {
+                    "code": "NL",
+                    "name": "Netherlands"
+                },
+                {
+                    "code": "NO",
+                    "name": "Norway"
+                },
+                {
+                    "code": "PL",
+                    "name": "Poland"
+                },
+                {
+                    "code": "PT",
+                    "name": "Portugal"
+                },
+                {
+                    "code": "RO",
+                    "name": "Romania"
+                },
+                {
+                    "code": "RS",
+                    "name": "Serbia"
+                },
+                {
+                    "code": "RU",
+                    "name": "Russia"
+                },
+                {
+                    "code": "SE",
+                    "name": "Sweden"
+                },
+                {
+                    "code": "SI",
+                    "name": "Slovenia"
+                },
+                {
+                    "code": "SJ",
+                    "name": "Svalbard and Jan Mayen"
+                },
+                {
+                    "code": "SK",
+                    "name": "Slovakia"
+                },
+                {
+                    "code": "SM",
+                    "name": "San Marino"
+                },
+                {
+                    "code": "UA",
+                    "name": "Ukraine"
+                },
+                {
+                    "code": "VA",
+                    "name": "Vatican City"
+                },
+                {
+                    "code": "XK",
+                    "name": "Kosovo"
+                }
+            ]
+        }
+    }
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          <b>Response Status:</b> 200 | <b>Time:</b> 101ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Status code is 200
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          No GraphQL errors present
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Response contains data
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Field 'data.continent.code' equals 'EU'
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Field 'data.continent.name' equals 'Europe'
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Continent country count: <b>53</b>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>4:22:18 pm</td>
+        <td>
+          Test PASSED: shouldFetchEuropeWithCountries
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="test-wrapper row view category-view attributes-view">
+<div class="test-list">
+<div class="test-list-tools">
+<ul class="tools pull-left"><li><a href=""><span class="font-size-14">Category</span></a></li></ul>
+<ul class="tools text-right"><li><a href="#"><span class="badge badge-primary">2</span></a></li></ul>
+</div>
+<div class="test-list-wrapper scrollable">
+<ul class="test-list-item">
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>7</span>
+</span>
+<p class="name">regression</p>
+<p class="duration text-sm">7 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>regression</h4>
+<span status="pass" class='badge log pass-bg'>7 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>16:22:17 pm</td>
+<td>
+<a href="#" class="linked" test-id='3' id='3'>Should fetch United States by code US</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>16:22:17 pm</td>
+<td>
+<a href="#" class="linked" test-id='5' id='5'>Should fetch France using the GraphQLRequest builder</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>16:22:17 pm</td>
+<td>
+<a href="#" class="linked" test-id='2' id='2'>Should fetch all countries — list size exceeds 200</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>16:22:17 pm</td>
+<td>
+<a href="#" class="linked" test-id='1' id='1'>Should always return HTTP 200 even when GraphQL errors are present</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>16:22:18 pm</td>
+<td>
+<a href="#" class="linked" test-id='6' id='6'>Should return an error for a non-existent field</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>16:22:18 pm</td>
+<td>
+<a href="#" class="linked" test-id='7' id='7'>Should fetch all 7 continents</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>16:22:18 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='8'>Should fetch Europe and validate it has more than 30 countries</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>7</span>
+<span class='badge log badge-danger'>1</span>
+</span>
+<p class="name">smoke</p>
+<p class="duration text-sm">8 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>smoke</h4>
+<span status="pass" class='badge log pass-bg'>7 passed</span>
+<span status="fail" class='badge log badge-danger'>1 failed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>16:22:17 pm</td>
+<td>
+<a href="#" class="linked" test-id='4' id='4'>Should validate user field values</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>16:22:17 pm</td>
+<td>
+<a href="#" class="linked" test-id='5' id='5'>Should fetch France using the GraphQLRequest builder</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>16:22:17 pm</td>
+<td>
+<a href="#" class="linked" test-id='2' id='2'>Should fetch all countries — list size exceeds 200</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>16:22:17 pm</td>
+<td>
+<a href="#" class="linked" test-id='3' id='3'>Should fetch United States by code US</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>16:22:17 pm</td>
+<td>
+<a href="#" class="linked" test-id='1' id='1'>Should always return HTTP 200 even when GraphQL errors are present</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>16:22:18 pm</td>
+<td>
+<a href="#" class="linked" test-id='6' id='6'>Should return an error for a non-existent field</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>16:22:18 pm</td>
+<td>
+<a href="#" class="linked" test-id='7' id='7'>Should fetch all 7 continents</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>16:22:18 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='8'>Should fetch Europe and validate it has more than 30 countries</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="test-content scrollable">
+<div class="test-content-detail">
+<div class="detail-body"></div>
+</div>
+</div>
+</div><div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>Mar 6, 2026 04:22:17 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>Mar 6, 2026 04:22:18 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Tests Passed</p>
+<h3>7</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Tests Failed</p>
+<h3>1</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Tests</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='87%'>
+<b>7</b> tests passed
+</small>
+</div>
+<div>
+<small data-tooltip='12%'><b>1</b> tests failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Log events</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='events-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='6%'><b>7</b> events passed</small></div>
+<div>
+<small data-tooltip='0%'><b>1</b> events failed,
+<b data-tooltip='%'>95</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"Should fetch United States by code US":0.759,"Should validate user field values":0.891,"Should fetch France using the GraphQLRequest builder":0.759,"Should always return HTTP 200 even when GraphQL errors are present":0.849,"Should fetch all countries — list size exceeds 200":0.917,"Should return an error for a non-existent field":0.343,"Should fetch all 7 continents":0.181,"Should fetch Europe and validate it has more than 30 countries":0.11
+};
+</script>
+<div class="row">
+<div class="col-lg-6 col-md-12 category-container">
+<div class="card">
+<div class="card-header"><p>Tags</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Passed</th><th>Failed</th><th>Skipped</th><th>Others</th><th>Passed %</th></tr></thead><tbody>
+<tr>
+<td>regression</td>
+<td>7</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>smoke</td>
+<td>7</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>87.5%</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+<div class="col-lg-6 col-md-12 sysenv-container">
+<div class="card">
+<div class="card-header"><p>System/Environment</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Value</th></tr></thead>
+<tbody>
+<tr>
+<td>Framework</td>
+<td>GraphQL Test Framework v1.0.0</td>
+</tr>
+<tr>
+<td>Java Version</td>
+<td>25.0.2</td>
+</tr>
+<tr>
+<td>OS</td>
+<td>Mac OS X</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 7,
+failParent: 1,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 0,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 0,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+passEvents: 7,
+failEvents: 1,
+warningEvents: 0,
+skipEvents: 0,
+infoEvents: 95
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@ce8b10435bcbae260c334c0d0c6b61d2c19b6168/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>

@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["data"],
+  "properties": {
+    "data": {
+      "type": "object",
+      "required": ["continent"],
+      "properties": {
+        "continent": {
+          "type": ["object", "null"],
+          "required": ["code", "name"],
+          "properties": {
+            "code": { "type": "string" },
+            "name": { "type": "string" },
+            "countries": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": ["code", "name"],
+                "properties": {
+                  "code": { "type": "string" },
+                  "name": { "type": "string" }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

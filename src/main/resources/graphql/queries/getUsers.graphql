@@ -1,0 +1,8 @@
+query GetUsers($limit: Int, $offset: Int) {
+  users(limit: $limit, offset: $offset) {
+    id
+    name
+    email
+    role
+  }
+}

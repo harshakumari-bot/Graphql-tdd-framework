@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="6.83" tests="2" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/harshakumari/Documents/graphql-testing-framework-main/target/test-classes:/Users/harshakumari/Documents/graphql-testing-framework-main/target/classes:/Users/harshakumari/.m2/repository/io/rest-assured/rest-assured/5.4.0/rest-assured-5.4.0.jar:/Users/harshakumari/.m2/repository/org/apache/groovy/groovy/4.0.16/groovy-4.0.16.jar:/Users/harshakumari/.m2/repository/org/apache/groovy/groovy-xml/4.0.16/groovy-xml-4.0.16.jar:/Users/harshakumari/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/Users/harshakumari/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/Users/harshakumari/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/Users/harshakumari/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/Users/harshakumari/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/Users/harshakumari/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/harshakumari/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/Users/harshakumari/.m2/repository/io/rest-assured/json-path/5.4.0/json-path-5.4.0.jar:/Users/harshakumari/.m2/repository/org/apache/groovy/groovy-json/4.0.16/groovy-json-4.0.16.jar:/Users/harshakumari/.m2/repository/io/rest-assured/rest-assured-common/5.4.0/rest-assured-common-5.4.0.jar:/Users/harshakumari/.m2/repository/io/rest-assured/xml-path/5.4.0/xml-path-5.4.0.jar:/Users/harshakumari/.m2/repository/org/apache/commons/commons-lang3/3.11/commons-lang3-3.11.jar:/Users/harshakumari/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.16.1/jackson-databind-2.16.1.jar:/Users/harshakumari/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.16.1/jackson-core-2.16.1.jar:/Users/harshakumari/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.16.1/jackson-annotations-2.16.1.jar:/Users/harshakumari/.m2/repository/com/networknt/json-schema-validator/1.3.3/json-schema-validator-1.3.3.jar:/Users/harshakumari/.m2/repository/com/ethlo/time/itu/1.8.0/itu-1.8.0.jar:/Users/harshakumari/.m2/repository/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.15.3/jackson-dataformat-yaml-2.15.3.jar:/Users/harshakumari/.m2/repository/org/yaml/snakeyaml/2.1/snakeyaml-2.1.jar:/Users/harshakumari/.m2/repository/org/testng/testng/7.9.0/testng-7.9.0.jar:/Users/harshakumari/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/harshakumari/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/harshakumari/.m2/repository/io/qameta/allure/allure-testng/2.25.0/allure-testng-2.25.0.jar:/Users/harshakumari/.m2/repository/io/qameta/allure/allure-java-commons/2.25.0/allure-java-commons-2.25.0.jar:/Users/harshakumari/.m2/repository/io/qameta/allure/allure-model/2.25.0/allure-model-2.25.0.jar:/Users/harshakumari/.m2/repository/io/qameta/allure/allure-test-filter/2.25.0/allure-test-filter-2.25.0.jar:/Users/harshakumari/.m2/repository/io/qameta/allure/allure-rest-assured/2.25.0/allure-rest-assured-2.25.0.jar:/Users/harshakumari/.m2/repository/io/qameta/allure/allure-attachments/2.25.0/allure-attachments-2.25.0.jar:/Users/harshakumari/.m2/repository/org/freemarker/freemarker/2.3.31/freemarker-2.3.31.jar:/Users/harshakumari/.m2/repository/org/aspectj/aspectjweaver/1.9.21/aspectjweaver-1.9.21.jar:/Users/harshakumari/.m2/repository/org/slf4j/slf4j-api/2.0.11/slf4j-api-2.0.11.jar:/Users/harshakumari/.m2/repository/ch/qos/logback/logback-classic/1.4.14/logback-classic-1.4.14.jar:/Users/harshakumari/.m2/repository/ch/qos/logback/logback-core/1.4.14/logback-core-1.4.14.jar:"/>
+    <property name="java.vm.vendor" value="Homebrew"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="user.timezone" value="Asia/Kolkata"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="/opt/homebrew/Cellar/openjdk/25.0.2/libexec/openjdk.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/harshakumari/Documents/graphql-testing-framework-main/target/surefire/surefirebooter-20260309151317308_3.jar /Users/harshakumari/Documents/graphql-testing-framework-main/target/surefire 2026-03-09T15-13-17_276-jvmRun1 surefire-20260309151317308_1tmp surefire_0-20260309151317308_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/harshakumari/Documents/graphql-testing-framework-main/target/test-classes:/Users/harshakumari/Documents/graphql-testing-framework-main/target/classes:/Users/harshakumari/.m2/repository/io/rest-assured/rest-assured/5.4.0/rest-assured-5.4.0.jar:/Users/harshakumari/.m2/repository/org/apache/groovy/groovy/4.0.16/groovy-4.0.16.jar:/Users/harshakumari/.m2/repository/org/apache/groovy/groovy-xml/4.0.16/groovy-xml-4.0.16.jar:/Users/harshakumari/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/Users/harshakumari/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/Users/harshakumari/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/Users/harshakumari/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/Users/harshakumari/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/Users/harshakumari/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/harshakumari/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/Users/harshakumari/.m2/repository/io/rest-assured/json-path/5.4.0/json-path-5.4.0.jar:/Users/harshakumari/.m2/repository/org/apache/groovy/groovy-json/4.0.16/groovy-json-4.0.16.jar:/Users/harshakumari/.m2/repository/io/rest-assured/rest-assured-common/5.4.0/rest-assured-common-5.4.0.jar:/Users/harshakumari/.m2/repository/io/rest-assured/xml-path/5.4.0/xml-path-5.4.0.jar:/Users/harshakumari/.m2/repository/org/apache/commons/commons-lang3/3.11/commons-lang3-3.11.jar:/Users/harshakumari/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.16.1/jackson-databind-2.16.1.jar:/Users/harshakumari/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.16.1/jackson-core-2.16.1.jar:/Users/harshakumari/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.16.1/jackson-annotations-2.16.1.jar:/Users/harshakumari/.m2/repository/com/networknt/json-schema-validator/1.3.3/json-schema-validator-1.3.3.jar:/Users/harshakumari/.m2/repository/com/ethlo/time/itu/1.8.0/itu-1.8.0.jar:/Users/harshakumari/.m2/repository/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.15.3/jackson-dataformat-yaml-2.15.3.jar:/Users/harshakumari/.m2/repository/org/yaml/snakeyaml/2.1/snakeyaml-2.1.jar:/Users/harshakumari/.m2/repository/org/testng/testng/7.9.0/testng-7.9.0.jar:/Users/harshakumari/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/harshakumari/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/harshakumari/.m2/repository/io/qameta/allure/allure-testng/2.25.0/allure-testng-2.25.0.jar:/Users/harshakumari/.m2/repository/io/qameta/allure/allure-java-commons/2.25.0/allure-java-commons-2.25.0.jar:/Users/harshakumari/.m2/repository/io/qameta/allure/allure-model/2.25.0/allure-model-2.25.0.jar:/Users/harshakumari/.m2/repository/io/qameta/allure/allure-test-filter/2.25.0/allure-test-filter-2.25.0.jar:/Users/harshakumari/.m2/repository/io/qameta/allure/allure-rest-assured/2.25.0/allure-rest-assured-2.25.0.jar:/Users/harshakumari/.m2/repository/io/qameta/allure/allure-attachments/2.25.0/allure-attachments-2.25.0.jar:/Users/harshakumari/.m2/repository/org/freemarker/freemarker/2.3.31/freemarker-2.3.31.jar:/Users/harshakumari/.m2/repository/org/aspectj/aspectjweaver/1.9.21/aspectjweaver-1.9.21.jar:/Users/harshakumari/.m2/repository/org/slf4j/slf4j-api/2.0.11/slf4j-api-2.0.11.jar:/Users/harshakumari/.m2/repository/ch/qos/logback/logback-classic/1.4.14/logback-classic-1.4.14.jar:/Users/harshakumari/.m2/repository/ch/qos/logback/logback-core/1.4.14/logback-core-1.4.14.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/harshakumari"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-01-20"/>
+    <property name="java.home" value="/opt/homebrew/Cellar/openjdk/25.0.2/libexec/openjdk.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/harshakumari/Documents/graphql-testing-framework-main"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/harshakumari/Documents/graphql-testing-framework-main/target/surefire/surefirebooter-20260309151317308_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="25.0.2"/>
+    <property name="user.name" value="harshakumari"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="26.3"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Homebrew"/>
+    <property name="localRepository" value="/Users/harshakumari/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/60/4dyf5tjn6bggg4xfxgny_z7c0000gn/T/"/>
+    <property name="java.version" value="25.0.2"/>
+    <property name="user.dir" value="/Users/harshakumari/Documents/graphql-testing-framework-main"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/harshakumari/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Homebrew"/>
+    <property name="java.vm.version" value="25.0.2"/>
+    <property name="stdin.encoding" value="UTF-8"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="shouldReturnErrorForNonExistentField" classname="com.graphql.framework.tests.countries.CountriesErrorHandlingTest" time="6.212">
+    <system-out><![CDATA[15:13:17.863 [main] WARN  org.testng.TestNG - Ignoring duplicate listener : io.qameta.allure.testng.AllureTestNg
+15:13:17.865 [main] WARN  org.testng.TestNG - Ignoring duplicate listener : io.qameta.allure.testng.AllureTestNg
+15:13:17.865 [main] WARN  org.testng.TestNG - Ignoring duplicate listener : io.qameta.allure.testng.AllureTestNg
+...
+... TestNG 7.9.0 by Cédric Beust (cedric@beust.com)
+...
+
+15:13:18.050 [TestNG-test-Countries API Tests-1] DEBUG c.g.framework.utils.ConfigReader - Loaded configuration from config.properties
+15:13:18.050 [TestNG-test-Countries API Tests-2] DEBUG c.g.framework.utils.ConfigReader - Loaded configuration from config.properties
+15:13:23.132 [TestNG-test-Countries API Tests-2] DEBUG c.g.framework.utils.QueryFileReader - Loading GraphQL file: graphql/queries/getContinent.graphql
+15:13:23.133 [TestNG-test-Countries API Tests-2] INFO  c.g.framework.client.GraphQLClient - Executing query operation: getContinent.graphql
+15:13:23.135 [TestNG-test-Countries API Tests-1] INFO  c.g.framework.client.GraphQLClient - Executing query operation: inline
+15:13:23.241 [TestNG-test-Countries API Tests-1] INFO  c.g.framework.client.GraphQLClient - Executing GraphQL request
+15:13:23.241 [TestNG-test-Countries API Tests-1] DEBUG c.g.framework.client.GraphQLClient - Request body: {"query":"{ country(code: \"US\") { nonExistentField } }"}
+15:13:23.241 [TestNG-test-Countries API Tests-2] INFO  c.g.framework.client.GraphQLClient - Executing GraphQL request
+15:13:23.241 [TestNG-test-Countries API Tests-2] DEBUG c.g.framework.client.GraphQLClient - Request body: {"variables":{"code":"EU"},"query":"query GetContinent($code: ID!) {\n  continent(code: $code) {\n    code\n    name\n    countries {\n      code\n      name\n    }\n  }\n}\n"}
+15:13:23.242 [TestNG-test-Countries API Tests-2] DEBUG c.g.f.client.RestAssuredHttpClient - Sending GraphQL request to: https://countries.trevorblades.com/graphql
+15:13:23.242 [TestNG-test-Countries API Tests-1] DEBUG c.g.f.client.RestAssuredHttpClient - Sending GraphQL request to: https://countries.trevorblades.com/graphql
+15:13:24.158 [TestNG-test-Countries API Tests-2] DEBUG c.g.f.client.RestAssuredHttpClient - Received response: status=200, time=471ms
+15:13:24.288 [TestNG-test-Countries API Tests-1] DEBUG c.g.f.client.RestAssuredHttpClient - Received response: status=200, time=615ms
+]]></system-out>
+  </testcase>
+  <testcase name="shouldFetchEuropeWithCountries" classname="com.graphql.framework.tests.countries.ContinentQueryTest" time="6.269"/>
+</testsuite>
